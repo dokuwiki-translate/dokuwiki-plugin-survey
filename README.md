@@ -15,7 +15,7 @@ on how to install plugins in DokuWiki.
 Base on [Dennis Ploeger](https://github.com/dploeger) & community works.
 
 Contributors:
-[![](https://opencollective.com/hdokuwiki-plugin-survey/contributors.svg?width=890&button=false)](https://github.com/DRINGOT/dokuwiki-plugin-survey/graphs/contributors)
+[![](https://opencollective.com/dokuwiki-plugin-survey/contributors.svg?width=890&button=false)](https://github.com/DRINGOT/dokuwiki-plugin-survey/graphs/contributors)
 ----
 Copyright (C) [DRINGOT](https://github.com/DRINGOT)
 
